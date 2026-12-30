@@ -1,0 +1,13 @@
+Naisten ymmärtämisen opas – GitHub Pages -paketti
+
+Lataa ZIP ja pura se. Lataa KAIKKI nämä tiedostot GitHub-repositorion juureen (samaan kansioon):
+- index.html
+- manifest.json
+- sw.js
+- icon.svg
+- icon-192.png
+- icon-512.png
+
+GitHubissa: Settings > Pages > Deploy from a branch > main > /(root).
+
+Älä lataa ZIP-tiedostoa sellaisenaan GitHubiin. Pura se ensin ja lataa sen sisältö.
