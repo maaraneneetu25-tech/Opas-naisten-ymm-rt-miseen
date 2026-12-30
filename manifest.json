@@ -1,0 +1,18 @@
+{
+  "name": "Naisten ymmärtämisen opas",
+  "short_name": "Ymmärtämisen opas",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0d14",
+  "theme_color": "#11111a",
+  "description": "Opas parempaan vuorovaikutukseen.",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
